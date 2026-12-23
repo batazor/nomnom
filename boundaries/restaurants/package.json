@@ -24,7 +24,7 @@
     "@testcontainers/mongodb": "12.2.1",
     "@types/migrate-mongo": "14.0.0",
     "@types/node": "26.6.5",
-    "dependency-cruiser": "18.7.0",
+    "dependency-cruiser": "18.9.1",
     "testcontainers": "12.2.1",
     "typescript": "7.0.2"
   },
